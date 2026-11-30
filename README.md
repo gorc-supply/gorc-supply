@@ -22,6 +22,8 @@ Sou o Gabriel, de Olinda (PE). Trabalho com Supply Chain & Operations e estou te
 
 Foi isso que me levou a estudar dados a sério. Já são <!--HORAS-->999<!--/HORAS--> horas de curso entre BI, SQL, Python, estatística e engenharia de dados, e hoje meu foco é juntar as duas pontas: pegar o que a empresa já tem no ERP e nas planilhas e transformar em resposta para o que comprar, quanto e quando.
 
+Em novembro de 2026 concluí o bootcamp Microsoft AI for Tech – Azure Databricks (DIO, patrocinado pela Microsoft) com uma [série de quatro projetos de engenharia de dados na Azure](https://gorc-supply.github.io/azure.html): Data Factory com custos sob controle, ingestão de um ERP local para o Data Lake, notebooks no Databricks com IA e CI/CD no Azure DevOps.
+
 ## Supply OPME
 
 É o projeto em que estou trabalhando. A ideia é ser o departamento de Supply Chain de distribuidoras e importadoras de OPME (órteses, próteses e materiais especiais) que não têm um planejador dedicado, sem virar mais um ERP. O sistema recebe o que a empresa já exporta, como planilhas, XML de NF-e e DANFE em PDF, confere tudo linha a linha e devolve indicadores, alertas de validade e uma fila de ações para hoje, para a semana e para o mês.
